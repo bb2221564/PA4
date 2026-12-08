@@ -36,7 +36,7 @@ st.markdown(
 
     /* ช่องกรอกข้อความ */
     .stTextInput > div > div > input {
-        background-color: #000000;
+        background-color: #FFFFFF;
         color: #1F2937;
         border: 1px solid #9CA3AF;
         border-radius: 8px;
