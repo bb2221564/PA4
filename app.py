@@ -38,7 +38,7 @@ st.markdown(
     .stTextInput > div > div > input {
         background-color: #FFFFFF;
         color: #1F2937;
-        border: 1px solid #9CA3AF;
+        border: 1px solid #000000;
         border-radius: 8px;
     }
 
